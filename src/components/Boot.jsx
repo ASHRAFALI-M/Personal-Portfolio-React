@@ -10,7 +10,7 @@ const LINES = [
   ['agent', 'ashrafali.m', 'ready'],
   ['index', `${CASES.length} projects · ${CASES.length} case studies`, 'ok'],
   ['script', `${INTENTS.length} answers · 0 model calls`, 'local'],
-  ['mesh', '7 projects → 1 gateway', 'live'],
+  ['mesh', '5 projects → 1 gateway', 'live'],
 ]
 
 const STEP = 190

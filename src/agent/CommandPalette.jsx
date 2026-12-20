@@ -91,7 +91,7 @@ export default function CommandPalette({ open, onClose, onAsk, onAskDomain, onGo
               <div key={it.kind + it.id}>
                 {head && (
                   <div className="pal-group">
-                    {head === 'ask' ? 'Ask' : head === 'domain' ? 'The 7 projects' : head === 'go' ? 'Jump to' : 'Case studies'}
+                    {head === 'ask' ? 'Ask' : head === 'domain' ? 'The 5 projects' : head === 'go' ? 'Jump to' : 'Case studies'}
                   </div>
                 )}
                 <button
