@@ -78,7 +78,7 @@ export default function Console({ agent, onGo, onPalette, clock }) {
       <div className="wrap">
         <div className="eyebrow">
           <span className="pulse" aria-hidden="true" />
-          <b>AI developer</b> · production AI · Manama
+          <b>AI developer</b> · production AI · open to remote roles with global teams, working from India
         </div>
 
         <div className={`plate${CUTOUT ? ' has-cut' : ''}`}>

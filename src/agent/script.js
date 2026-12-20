@@ -176,7 +176,7 @@ export const SUGGESTED = ['who', 'production', 'layla', 'work', 'safety', 'cost'
 
 
 /* ==========================================================================
-   THE 7 PROJECTS
+   THE 5 PROJECTS
    The verified pieces of the AI layer at ASKRE, around the gateway hub.
    AgentGraph renders `code` as the node labels, so this array is the single
    source of truth for the mesh and the answers both.
